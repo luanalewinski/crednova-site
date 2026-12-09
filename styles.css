@@ -1,5 +1,5 @@
 /*
-  Devanote: identidade da marca
+  Crednova: identidade da marca
   Roxo #00525a · Marinho #00525a · Claro #e8f6f6
   Títulos Figtree · Corpo Inter · Logo Urbanist
 */
@@ -302,7 +302,7 @@ a.contact-item:hover { border-color: var(--purple); color: var(--ink); transform
 
 /* Rodapé */
 .site-footer { background: var(--navy); color: #c4dde3; padding: 72px 0 40px; font-size: 15px; }
-.footer-grid { display: grid; grid-template-columns: 1.2fr 1fr 0.8fr; gap: 48px; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; }
 .site-footer .brand { color: #fff; margin-bottom: 16px; }
 .site-footer .brand:hover { color: #fff; }
 .site-footer h2 { font-family: var(--font-title); font-size: 16px; font-weight: 700; letter-spacing: 0; color: #fff; margin-bottom: 14px; }
