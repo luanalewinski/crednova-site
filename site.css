@@ -51,7 +51,7 @@ section[id]{scroll-margin-top:84px}
 .logo b{font-family:"Urbanist","Figtree",sans-serif;font-weight:700;font-size:25px;letter-spacing:-.03em;line-height:1}
 
 /* Cabeçalho */
-.site-header{z-index:60;color:#0d2b3e;border-bottom:1px solid #0000;transition:background .3s,box-shadow .3s,border-color .3s,color .3s;position:fixed;top:0;left:0;right:0;}
+.site-header{z-index:60;color:#fff;border-bottom:1px solid #0000;transition:background .3s,box-shadow .3s,border-color .3s,color .3s;position:fixed;top:0;left:0;right:0;}
 .site-header.is-solid{color:var(--ink);background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom-color:var(--line);}
 .site-header.is-solid .logo b{color:var(--navy)}
 .header-row{justify-content:space-between;align-items:center;gap:16px;height:76px;display:flex}
@@ -75,26 +75,27 @@ section[id]{scroll-margin-top:84px}
 @keyframes menuIn{0%{opacity:0}to{opacity:1}}
 
 /* Topo (fundo animado no lugar do vídeo) */
-.vhero{z-index:1;background:#f4fbfb;position:relative}
+.vhero{z-index:1;background:#071a28;position:relative}
 .vhero-sticky{align-items:center;min-height:100vh;display:flex;position:relative;overflow:hidden;padding:110px 0 120px}
 .aurora{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:0;transition:opacity 1.2s ease}
 .aurora.ativo{opacity:1}
-.vhero-fallback{position:absolute;inset:0;z-index:0;background:radial-gradient(45% 45% at 95% 5%,#5cc7ed9e,transparent 70%),radial-gradient(60% 30% at 75% 55%,#00d8c4b3,transparent 72%),radial-gradient(25% 25% at 98% 72%,#3dff6680,transparent 70%),linear-gradient(#e7f8f9,#f6fcfc)}
-.vhero-scrim{z-index:1;background:linear-gradient(90deg,#f6fcfcf2 0%,#f6fcfcb3 32%,#f6fcfc00 60%);position:absolute;inset:0;pointer-events:none}
-.vhero-sticky::after{content:"";z-index:2;pointer-events:none;opacity:.1;mix-blend-mode:multiply;background-size:180px 180px;background-image:var(--grao);position:absolute;inset:0}
+.vhero-fallback{position:absolute;inset:0;z-index:0;background:radial-gradient(70% 40% at 80% 45%,#004a52 0%,transparent 70%),radial-gradient(40% 30% at 95% 30%,#00d8c440 0%,transparent 70%),linear-gradient(#0e3047,#0a2233 55%,#071a28)}
+.vhero-scrim{z-index:1;background:linear-gradient(90deg,#071a28d9 0%,#071a2880 30%,#071a2800 58%);position:absolute;inset:0;pointer-events:none}
+.vhero-sticky::after{content:"";z-index:2;pointer-events:none;opacity:.14;mix-blend-mode:overlay;background-size:180px 180px;background-image:var(--grao);position:absolute;inset:0}
 .vhero-wrap{z-index:3;width:100%;position:relative;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}
-.vhero-content{z-index:3;color:var(--ink);flex-direction:column;gap:20px;max-width:640px;display:flex;position:relative}
-.vhero-eyebrow{letter-spacing:.18em;text-transform:uppercase;color:#00525a;align-items:center;gap:8px;font-size:12px;font-weight:600;display:inline-flex}
-.vhero-title{letter-spacing:-.04em;color:#0d2b3e;font-size:clamp(44px,7vw,88px);font-weight:600;line-height:1}
-.vhero-title .t-thin{color:#0d2b3e;font-weight:300}
-.vhero-title .t-lar{background:linear-gradient(100deg,#00525a 0%,#00a89c 55%,#00c2b0 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.vhero-sub{color:#33505f;max-width:44ch;font-size:clamp(17px,2vw,20px);line-height:1.5}
+.vhero-content{z-index:3;color:#fff;flex-direction:column;gap:20px;max-width:640px;display:flex;position:relative}
+.vhero-eyebrow{letter-spacing:.18em;text-transform:uppercase;color:#00d8c4;align-items:center;gap:8px;font-size:12px;font-weight:600;display:inline-flex}
+.vhero-title{letter-spacing:-.04em;color:#fff;font-size:clamp(44px,7vw,88px);font-weight:600;line-height:1}
+.vhero-title .t-thin{color:#fff;font-weight:300}
+.vhero-title .t-lar{color:#00d8c4}
+.vhero-title .t-reg{font-weight:400}
+.vhero-sub{color:#fff;max-width:44ch;font-size:clamp(17px,2vw,20px);line-height:1.5}
 .vhero-actions{margin-top:6px}
 .vhero-trust{flex-wrap:wrap;gap:22px;margin:16px 0 0;padding:0;list-style:none;display:flex}
-.vhero-trust li{color:#0d2b3e;align-items:center;gap:8px;font-size:14px;display:inline-flex}
-.vhero-trust svg{color:#00a89c}
-.vhero-cue{z-index:3;color:#0d2b3e;letter-spacing:.24em;text-transform:uppercase;flex-direction:column;align-items:center;gap:10px;font-size:10px;display:flex;position:absolute;bottom:30px;left:50%;transform:translate(-50%)}
-.vhero-cue-line{transform-origin:top;background:linear-gradient(#0d2b3ecc,#0000);width:1px;height:38px;animation:1.8s ease-in-out infinite cue}
+.vhero-trust li{color:#fff;align-items:center;gap:8px;font-size:14px;display:inline-flex}
+.vhero-trust svg{color:#00d8c4}
+.vhero-cue{z-index:3;color:#fff;letter-spacing:.24em;text-transform:uppercase;flex-direction:column;align-items:center;gap:10px;font-size:10px;display:flex;position:absolute;bottom:30px;left:50%;transform:translate(-50%)}
+.vhero-cue-line{transform-origin:top;background:linear-gradient(#fffc,#0000);width:1px;height:38px;animation:1.8s ease-in-out infinite cue}
 @keyframes cue{0%,to{opacity:.4;transform:scaleY(.5)}50%{opacity:1;transform:scaleY(1)}}
 
 /* Cena do celular no topo, toca por tempo (--p de 0 a 1) */
@@ -311,7 +312,7 @@ section[id]{scroll-margin-top:84px}
   .header-burger{display:flex}
   .vhero-sticky{padding:104px 0 40px;min-height:auto}
   .vhero-wrap{grid-template-columns:1fr;gap:12px}
-  .vhero-scrim{background:linear-gradient(#f6fcfce6,#f6fcfc99 60%,#f6fcfce6)}
+  .vhero-scrim{background:linear-gradient(#071a28cc,#071a2866 60%,#071a28cc)}
   .vhero-cue{display:none}
   .cena{height:500px;max-width:420px;width:100%;margin:0 auto}
   .sticky-cta{display:block}
@@ -359,3 +360,10 @@ section[id]{scroll-margin-top:84px}
   .cf-card-media{flex:none;height:200px}
   .cf-foot{display:none}
 }
+
+.vhero .btn-primary,.site-header:not(.is-solid) .header-cta .btn-primary{background:#ffffff14;color:#fff;border-color:#ffffff38;box-shadow:0 10px 30px -14px #000}
+.vhero .btn-primary:hover,.site-header:not(.is-solid) .header-cta .btn-primary:hover{background:#ffffff24;border-color:#ffffff59}
+
+.vhero .vhero-actions .btn-primary,.sim-cta.btn-primary{background:#00d8c4;color:#0a2233;border-color:#00d8c4;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 14px 34px -12px #00d8c48c}
+.vhero .vhero-actions .btn-primary:hover,.sim-cta.btn-primary:hover{background:#2ee6d4;border-color:#2ee6d4;box-shadow:0 18px 40px -12px #00d8c4b3}
+.vhero .vhero-actions .btn-ar,.sim-cta .btn-ar{background:#0a2233;color:#00d8c4}
