@@ -1,0 +1,6 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/:path*", "has": [{ "type": "host", "value": "www.crednovapromotora.com.br" }], "destination": "https://crednovapromotora.com.br/:path*", "permanent": true }
+  ]
+}

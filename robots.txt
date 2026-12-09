@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://crednovapromotora.com.br/sitemap.xml
